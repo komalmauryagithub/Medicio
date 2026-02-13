@@ -1,0 +1,986 @@
+/* // Extra small devices (portrait phones, less than 576px) */
+@media (max-width: 575.98px) {
+    .row_1 {
+        position: fixed;
+        background-color: rgb(197, 24, 197);
+        height: 63px;
+        width: 100%;
+    }
+
+    .row1_para {
+        line-height: 0;
+        color: white;
+        font-size: 15px;
+        text-align: center;
+        margin-top: 0px;
+    }
+
+    .row_2 {
+        background-color: rgb(240, 233, 233);
+        height: 63px;
+        width: 100%;
+    }
+
+    .toggle_btn {
+        margin-right: -41px;
+    }
+
+    .brand {
+        margin-left: -36px;
+        height: 30px;
+        width: 108px;
+    }
+
+    .apt_btn {
+        font-size: 13px !important;
+        color: white !important;
+        margin-left: 40px;
+    }
+
+    .cardd_icon {
+        margin-left: 23px !important;
+        margin-top: 32px !important;
+        font-size: 40px !important;
+        margin-bottom: 7px;
+        color: white;
+    }
+
+    .cardd_h1 {
+        color: white;
+        font-size: 30px;
+        margin-left: 20px;
+    }
+
+    .cardd_para {
+        margin-left: 22px;
+        margin-right: 14px;
+        color: white;
+        font-size: 15px;
+    }
+
+    .head3::after {
+        content: " ";
+        display: block;
+        width: 90px;
+        height: 2px;
+        background-color: rgb(197, 24, 197);
+        margin-top: 5px;
+        margin-left: 130px;
+    }
+
+    .car_h1 {
+        font-size: 15px;
+        color: black;
+        margin-bottom: 20px;
+    }
+
+    .car_para {
+        font-size: 10px;
+        color: black;
+    }
+
+    .car_btn {
+        font-size: 12px !important;
+    }
+
+
+
+    .cardd {
+        padding: 2px;
+        margin-top: 50px;
+        margin-bottom: -25px;
+        height: 206px;
+        width: 100%;
+    }
+
+    .row_3 {
+        margin-top: 54px;
+        background-color: rgb(197, 24, 197);
+        height: 310px;
+        width: 100%;
+        padding: 5px;
+    }
+
+    .head1 {
+        font-size: 24px;
+        color: white;
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    .para1 {
+        font-size: 13px;
+        color: white;
+        text-align: center;
+    }
+
+    .row3_btn {
+        text-align: center;
+        margin: auto;
+        padding: 5px;
+        border: 2px solid white !important;
+        border-radius: 5px !important;
+        color: white;
+        font-size: 15px !important;
+        background-color: rgb(197, 24, 197);
+    }
+
+    .row_3 {
+        margin-top: 54px;
+        background-color: rgb(197, 24, 197);
+        height: 231px;
+    }
+
+    .head2 {
+        font-size: 24px;
+        color: black;
+        text-align: center;
+        margin-top: 12px;
+    }
+
+
+
+
+    .head3 {
+        font-size: 17px;
+        color: black;
+
+        margin-top: 20px;
+    }
+
+    .para3 {
+        font-size: 15px;
+        color: black;
+    }
+
+    .icon_para {
+        font-size: 16px;
+    }
+
+    .head4 {
+        padding-top: 20px;
+        font-size: 22px;
+        text-align: center;
+    }
+
+    .head2::after {
+        content: " ";
+        display: block;
+        width: 90px;
+        height: 2px;
+        background-color: rgb(197, 24, 197);
+        margin-top: 5px;
+        margin-left: 160px !important;
+    }
+
+    .box_icon {
+        font-size: 55px;
+        color: rgb(197, 24, 197);
+        margin: 60px 0 0 0px;
+    }
+
+    h4::after {
+        content: "";
+        display: block;
+        margin-top: 5px;
+        margin-left: 149px;
+        height: 2px;
+        width: 76px;
+        background-color: rgb(197, 24, 197);
+    }
+
+
+    .box_h1 {
+        margin-top: -88px;
+        font-size: 60px;
+        text-align: center;
+    }
+
+    .box_para {
+        font-size: 26px;
+        text-align: center;
+    }
+
+    .box {
+        /* box-shadow: 1px 0px 16px black; */
+        background-color: white;
+        margin: 20px 0 50px 0;
+        padding: 10px;
+    }
+
+    .box_icon {
+        font-size: 55px;
+        color: rgb(197, 24, 197);
+        margin: 60px 0 0 26px;
+    }
+
+    .about_img2 {
+        height: 460px;
+        width: 100%;
+    }
+
+    .boxx {
+        text-align: center;
+        padding: 0 0px 0 0px;
+        margin: 14px;
+    }
+
+    .head4::after {
+        content: " ";
+        display: block;
+        width: 90px;
+        height: 2px;
+        background-color: rgb(197, 24, 197);
+        margin-top: 5px;
+        margin-left: 135px;
+    }
+
+    .input {
+        padding: 9px;
+    }
+
+    .da_te {
+        margin-top: 1px;
+        margin-bottom: 10px;
+
+    }
+
+    .form-select {
+        margin-bottom: 17px;
+        display: block;
+    }
+
+    .para2 {
+        font-size: 16px;
+        text-align: center;
+        margin-bottom: 23px;
+    }
+
+    .carddd {
+        margin-bottom: 28px !important;
+        position: relative;
+        height: 437px;
+        width: 100%;
+    }
+
+    .doctor {
+        height: 356px;
+        width: 100%;
+    }
+
+    .title {
+        line-height: 1;
+        font-size: 20px;
+        font-weight: bolder;
+    }
+
+    .card_price {
+        height: 350px;
+        width: 100%;
+        border-radius: 60px;
+        margin-top: 20px;
+    }
+
+    .about_img2 {
+        height: 321px;
+        width: 100%;
+    }
+
+    .head4 {
+        margin-top: -12px;
+    }
+
+    .row4 {
+        margin-top: -7px;
+        padding-top: 28px;
+        background-color: rgb(252, 218, 252);
+    }
+
+    .form {
+        margin-top: 30px;
+        height: 415px;
+    }
+
+    .row6 {
+        height: 1160px;
+        width: 100%;
+        background-color: rgb(252, 218, 252);
+        padding: 40px;
+    }
+
+    .row6 h1 {
+        font-size: 25px;
+        color: black;
+        margin: 24px 0px;
+    }
+.count-text {
+    font-size: 11px !important;
+    font-weight: normal;
+    margin-top: 10px;
+    margin-bottom: 0;
+    text-align: center;
+}
+.count-title {
+    font-size: 32px;
+    font-weight: normal;
+    margin-top: 10px;
+    margin-bottom: 0;
+    text-align: center;
+}
+}
+
+
+/* // Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) and (max-width: 767.98px) {}
+
+/* // Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) and (max-width: 991.98px) {
+    .row1_para {
+        color: white;
+        font-size: 14px;
+        text-align: center;
+        margin-top: 0px;
+    }
+
+    .row_2 {
+        background-color: rgb(240, 233, 233);
+        height: 62px;
+        width: 100%;
+    }
+
+    .brand {
+        margin-right: 74px;
+        margin-left: -4px;
+        height: 43px;
+        width: 131px;
+    }
+
+    .card_h1 {
+        color: black;
+        font-size: 19px;
+    }
+
+    .card_para {
+        color: black;
+        font-size: 13px;
+    }
+
+    .car_pic {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+        margin-top: 99px;
+    }
+
+    .cardd {
+        padding: 0px;
+        margin-top: 30px;
+        height: 217px;
+        width: 100%;
+    }
+
+    .cardd_icon {
+        margin-left: 21px !important;
+        margin-top: 21px !important;
+        font-size: 39px !important;
+        margin-bottom: 15px;
+        color: white;
+    }
+
+    .cardd_h1 {
+        color: white;
+        font-size: 19px;
+        margin-left: 15px;
+    }
+
+    .cardd_para {
+        margin-left: 16px;
+        margin-right: 20px;
+        color: white;
+        font-size: 13px;
+    }
+
+    .car_h1 {
+        font-size: 25px;
+        color: black;
+        margin-bottom: 4px;
+    }
+
+    .car_para {
+        font-size: 15px;
+        color: black;
+
+    }
+
+    .car_btn {
+        font-size: 13px !important;
+        color: white !important;
+        background-color: rgb(197, 24, 197) !important;
+    }
+
+    .car_pic {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+        height: 300px !important;
+        width: 100% !important;
+    }
+
+    .prev_icon {
+        position: absolute;
+        top: 219px;
+        left: 50px;
+        font-size: 60px !important;
+        padding: 20px;
+        border-radius: 50%;
+    }
+
+    .next_icon {
+        position: absolute;
+        top: 219px;
+        right: 50px;
+        font-size: 60px !important;
+        padding: 20px;
+        border-radius: 50%;
+    }
+
+    .toggle_btn {
+        margin-right: -297px;
+    }
+
+    .para2 {
+        font-size: 17px;
+        text-align: center;
+        margin-bottom: 50px;
+    }
+
+    .head3 {
+        font-size: 17px;
+        color: black;
+        margin-top: -22px !important;
+    }
+
+    .para3 {
+        font-size: 17px;
+        color: black;
+    }
+
+    .icon_para {
+        font-size: 15px;
+    }
+
+    .para3 {
+        font-size: 15px;
+        color: black;
+    }
+
+    .box_icon {
+        font-size: 60px;
+        color: rgb(197, 24, 197);
+        margin: 5px 0 0 30px;
+    }
+
+    .box_h1 {
+        font-size: 35px;
+        text-align: center;
+    }
+
+    .box_para {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .box {
+        /* box-shadow: 1px 0px 16px black; */
+        background-color: white;
+        margin: 40px 0 60px 0;
+        padding: 12px;
+    }
+
+    .iconn {
+        padding: 13px;
+        background-color: rgb(245, 244, 243);
+        margin: 0px 0 0 0px;
+        font-size: 25px;
+        color: rgb(197, 24, 197);
+    }
+
+    .head4::after {
+        content: " ";
+        display: block;
+        width: 90px;
+        height: 2px;
+        background-color: rgb(197, 24, 197);
+        margin-top: 5px;
+        margin-left: 322px;
+    }
+
+    .heading {
+        margin-left: -26px;
+        font-size: 20px;
+    }
+
+    .para {
+        margin-left: -29px;
+        font-size: 13px;
+    }
+
+    .boxx {
+        padding: -1px 31px 0 10px;
+        margin: 13px;
+    }
+
+    .head2::after {
+        content: " ";
+        display: block;
+        width: 90px;
+        height: 2px;
+        background-color: rgb(197, 24, 197);
+        margin-top: 5px;
+        margin-left: 306px;
+    }
+
+    .icon_ {
+        text-align: center !important;
+        font-size: 25px;
+        margin-top: -5px;
+    }
+
+    .icon_cent {
+        text-align: center;
+        height: 55px;
+        background-color: white;
+        width: 55px;
+    }
+
+    .text1 {
+        font-size: 12px;
+    }
+
+    .heading1::after {
+        content: "";
+        display: block;
+        margin-top: 5px;
+        margin-left: 54px;
+        height: 2px;
+        width: 76px;
+        background-color: rgb(197, 24, 197);
+    }
+
+    .head4 {
+        padding-top: 20px;
+        font-size: 30px;
+        text-align: center;
+    }
+
+    .para2 {
+        font-size: 17px;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .row3_btn {
+        text-align: center;
+        margin: auto;
+        padding: 5px;
+        border: 2px solid white !important;
+        border-radius: 5px !important;
+        color: white;
+        font-size: 17px !important;
+        background-color: rgb(197, 24, 197);
+    }
+
+    .para1 {
+        font-size: 15px;
+        color: white;
+        text-align: center;
+    }
+
+    .row_3 {
+        background-color: rgb(197, 24, 197);
+        height: 234px;
+    }
+
+    .head2 {
+        font-size: 30px;
+        color: black;
+        text-align: center;
+        margin-top: 23px;
+    }
+
+    .title {
+        font-size: 13px;
+        font-weight: bolder;
+    }
+
+    .card_txt {
+        font-size: 12px;
+    }
+
+    .carddd {
+        position: relative;
+        height: 254px;
+        width: 100%;
+    }
+
+    .middle i {
+        font-size: 18px;
+        color: rgb(79, 77, 77);
+        padding: 5px 5px;
+    }
+
+    .middle {
+        position: absolute;
+        transition: .3s ease;
+        top: 55%;
+        left: 10%;
+    }
+
+    .doctor {
+        height: 158px;
+        width: 100%;
+    }
+
+    .card_price {
+        height: 350px;
+        width: 100%;
+        border-radius: 60px;
+        margin-bottom: 48px;
+    }
+
+    .mid_row h2 {
+        font-size: 36px;
+    }
+
+    .list {
+        margin-top: 38px;
+    }
+
+    .depart {
+        height: 200px;
+        width: 100%;
+        margin-top: 2px;
+    }
+
+    .list span {
+        font-size: 19px;
+        margin-left: -20px;
+    }
+
+    .content .text .title {
+        font-size: 23px;
+    }
+
+    .text p {
+        font-size: 12px;
+    }
+
+    .content .list label {
+        cursor: pointer;
+        height: 60px;
+        line-height: 0px;
+    }
+
+    .content .list label {
+        cursor: pointer;
+        height: 44px;
+        line-height: 0px;
+    }
+
+    .container,
+    .container-sm {
+        max-width: 100% !important;
+    }
+
+    .content {
+        height: 200px;
+    }
+
+    .content .slider {
+        position: absolute;
+        left: -3px;
+        top: 28px !important;
+        height: 35px;
+        width: 100%;
+        border-radius: 12px;
+        transition: all 0.5s ease;
+        background: white;
+    }
+
+    .row5 h1 {
+        font-size: 17px;
+        font-weight: bold;
+    }
+
+    input {
+        height: 36px;
+        width: 100%;
+    }
+
+    .call {
+        height: 137px;
+    }
+
+    .email {
+        height: 137px;
+    }
+
+    .address {
+        height: 137px;
+    }
+
+    .form {
+        height: 305px;
+    }
+
+    .msg_btn {
+        font-size: 14px;
+        /* text-align: center; */
+        background-color: rgb(197, 24, 197);
+        border-radius: 5px;
+        border: 2px solid rgb(197, 24, 197);
+        padding: 3px 6px;
+        color: white;
+    }
+
+    .head2::after {
+        margin-left: 329px !important;
+
+    }
+
+    .section {
+        padding: 5px !important;
+    }
+
+    .row6 h1 {
+        font-size: 16px;
+        color: black;
+        margin-bottom: 25px;
+    }
+
+    .row6 p {
+        font-size: 13px;
+        line-height: 1;
+    }
+
+    .foot_icons i {
+        font-size: 14px !important;
+    }
+
+    h4::after {
+        content: "";
+        display: block;
+        margin-top: 5px;
+        margin-left: 65px;
+        height: 2px;
+        width: 76px;
+        background-color: rgb(197, 24, 197);
+    }
+
+    .row6 {
+        height: 310px;
+        width: 100%;
+        background-color: rgb(252, 218, 252);
+        padding: 40px;
+    }
+
+}
+
+
+/* // Large devices (desktops, 992px and up) */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+    .row_2 {
+        background-color: rgb(240, 233, 233);
+        height: 70px;
+    }
+
+    .navv {
+        margin-left: 17px;
+        font-size: 14px;
+        color: black;
+    }
+
+    .apt_btn {
+        font-size: 12px !important;
+        color: white !important;
+        margin-left: 29px;
+    }
+
+    .car_pic {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+        margin-top: 109px;
+        height: 344px;
+        width: 100% !important;
+    }
+
+    .prev_icon {
+        position: absolute;
+        top: 258px;
+        left: 50px !important;
+        font-size: 60px !important;
+        padding: 20px;
+        border-radius: 50%;
+    }
+
+    .next_icon {
+        position: absolute;
+        top: 258px;
+        right: 50px !important;
+        font-size: 60px !important;
+        padding: 20px;
+        border-radius: 50%;
+    }
+
+    .cardd {
+        padding: 20px;
+        margin-top: 30px;
+        height: 260px;
+        width: 100%;
+    }
+
+    .icon_para {
+        font-size: 15px;
+    }
+
+    .para3 {
+        font-size: 16px;
+        color: black;
+    }
+
+    .head3 {
+        font-size: 25px;
+        color: black;
+    }
+
+    .about_img {
+        height: 363px;
+        width: 100%;
+    }
+
+    .box_icon {
+        font-size: 45px;
+        color: rgb(197, 24, 197);
+        margin: 0 0 0 0;
+    }
+
+    .box_h1 {
+        margin-top: -50px;
+        font-size: 30px;
+        text-align: center;
+        margin-left: 30px;
+    }
+
+    .box_para {
+        margin-left: 50px;
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .box {
+        /* box-shadow: 1px 0px 16px black; */
+        background-color: white;
+        margin: 90px 0 100px 0;
+        padding: 12px;
+    }
+
+    .head2::after {
+        content: " ";
+        display: block;
+        width: 90px;
+        height: 2px;
+        background-color: rgb(197, 24, 197);
+        margin-top: 5px;
+        margin-left: 434px !important;
+    }
+
+
+    .iconn {
+        padding: 25px;
+        background-color: rgb(245, 244, 243);
+        margin: 10px 0 0 2px;
+        font-size: 24px;
+        color: rgb(197, 24, 197);
+    }
+
+    .boxx {
+        padding: 0px 0px 0 -6px !important;
+        margin: 10px;
+    }
+
+    .para {
+        margin-left: -25px;
+        font-size: 15px;
+    }
+
+    .heading {
+        font-size: 20px;
+        margin-left: -25px;
+
+    }
+
+    .heading1::after {
+        content: "";
+        display: block;
+        margin-top: 5px;
+        margin-left: 98px;
+        height: 2px;
+        width: 76px;
+        background-color: rgb(197, 24, 197);
+    }
+
+    .doctor {
+        height: 205px;
+        width: 100%;
+    }
+
+    .carddd {
+        position: relative;
+        height: 297px;
+        width: 100%;
+        /* box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px; */
+    }
+
+    .middle {
+        position: absolute;
+        transition: 0.3s;
+        top: 55%;
+        left: 8%;
+    }
+
+    .head4::after {
+        content: " ";
+        display: block;
+        width: 90px;
+        height: 2px;
+        background-color: rgb(197, 24, 197);
+        margin-top: 5px;
+        margin-left: 458px;
+    }
+
+    .para2 {
+        font-size: 20px;
+        text-align: center;
+        margin-bottom: 11px;
+    }
+
+    .content .text-content {
+        width: 80%;
+        height: 100%;
+        color: rgba(255, 255, 255, 0.7);
+        padding: 40px 0;
+        margin-left: 30px;
+    }
+
+    .row6 {
+        height: 343px;
+    }
+
+    .nav-link {
+        text-decoration: none !important;
+        padding: 0 8px !important;
+    }
+
+
+}
+
+/* // Extra large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {}
